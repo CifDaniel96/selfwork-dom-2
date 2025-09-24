@@ -21,12 +21,8 @@ button.addEventListener("click", () => {
         input.value = "";
         textarea.value = "";
     }
-});
-
-button.addEventListener("click", () => {
     if (title === "" || content === "") {
         alert("Per favore, compila entrambi i campi.");
         return;
     }
 });
-
